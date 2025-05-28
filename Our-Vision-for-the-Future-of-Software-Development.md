@@ -1,4 +1,4 @@
-# My Vision for LlamaBot
+# Our Vision for LlamaBot
 
 ## The Coming Explosion of Creativity & Entrepreneurship
 
