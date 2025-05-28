@@ -1,6 +1,6 @@
 Welcome to the LlamaBot Road Map! 🎉
 
-Here are high level thoughts about my next priorities for this project.
+Here are high level thoughts about next priorities for this project.
 
 UI/UX:
 1. Asset library for storing & sharing images, sounds, videos, and 3d objects
