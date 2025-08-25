@@ -1,3 +1,6 @@
+** NOTE: 08/25/2025: This is deprecated and needs to be updated. **
+
+
 Welcome to the LlamaBot Road Map! 🎉
 
 Here are high level thoughts about next priorities for this project.
